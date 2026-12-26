@@ -23,6 +23,8 @@ footer{text-align:center;color:#778;font-size:.75rem;padding:36px 14px 20px}
 #player iframe.short{width:auto;height:80vh;max-width:100%;aspect-ratio:9/16}
 #player button{font:inherit;color:#fff;background:#222;border:1px solid #444;border-radius:6px;padding:10px 24px}
 @media(min-width:700px){.card{flex-basis:calc((100% - 32px)/5);max-width:none}h2{font-size:1.4rem}}
+#player iframe.post{width:100%;max-width:550px;height:80vh;aspect-ratio:auto}
+.logox{font-size:2.4rem;color:#fff}
 </style>
 </head>
 <body>
@@ -40,12 +42,14 @@ const CATEGORIAS = {
 "https://youtu.be/-j-GpBDyzek?si=RFtAk3-EXHpJDCcR",
 "https://youtu.be/zRxjLgwVboo?si=hreAg7FTZROgZ0EG",
 "https://youtu.be/kB79Spa_ByY?si=R0XWQvLWqFTNOMEN",
+"https://www.youtube.com/watch?v=IQfimmT51gM&authuser=0",
 "https://youtu.be/8SeZf2v5U8s?si=5hFpetRnmt13GKFV",
 "https://youtu.be/psp4pRFl5Bo?si=SeB1rE6sHIyoMb-w",
 "https://youtu.be/d4dJe7QEvQw?si=Oqkox4IgejK515z6",
 "https://youtu.be/cIgjcpB9Ebc?is=QahNBy0bkR_GBKeB",
 "https://youtu.be/jlFMuP466Vk?si=LNuVjG4jjqOAdwzK",  
 "https://youtu.be/TLCg0t76cfo?is=90kp_i8kfGO1f8SX",
+"https://www.youtube.com/watch?v=FFKGBZc6G_A&authuser=0",
 "https://youtu.be/7BmoJ2j48P4?is=JA93w51SvACv2Qfz",
 "https://youtu.be/fXGiCUaY4qs?is=4_LCE86bMZcZGj5g",
 "https://youtu.be/N0YV-NCzY4k?is=i8KJ3hktRdegdAWQ",
@@ -71,6 +75,7 @@ const CATEGORIAS = {
 "https://youtu.be/JoyOSVjy6zQ?is=b4ipGG8bRBUGwnzD",
 "https://youtu.be/-ROU6-QPy-g?si=z8_jo4KZOimS7Gm4",
 "https://youtu.be/O9feUxg0ZmE?si=Cy7PWCgJcDu2yUbL",
+"https://www.youtube.com/watch?v=ZtuKizmCsdo&authuser=0",
   ],
   "História": [
 "https://youtu.be/hi2ud-Cmtv4?si=yLjr5o5NhQrJEDoV",
@@ -96,11 +101,12 @@ const CATEGORIAS = {
 "https://youtu.be/1P7_LCqht60?is=Zm9XBCP3BslNCMWJ",
   ],
   "Engenharia": [
+"https://youtube.com/shorts/djZmqufuVj4?is=H4ogjt9u3gfsMpv8",
 "https://youtu.be/i74nh87d9TI?si=T8kKV25442vQn5vr",
 "https://youtu.be/r2neOALmI7s?si=wHkUThOjQgfwvXX5",
-"https://youtu.be/QnAw8iZ0WV0?si=sk0Wh8id3xJs1zT4",
 "https://youtube.com/shorts/EBwtQmMH4ds?is=nMnsPqp_jTL3Kddg",
 "https://youtube.com/shorts/0t459mT50Xo?is=Rr_1HzNsJpyFHdf-",
+"https://www.youtube.com/watch?v=FMRZiJ8iwW4&authuser=0",
 "https://youtube.com/shorts/wdMEqRtcovQ?is=DnfFbozUjJxQPejn",
 "https://youtube.com/shorts/rJJ_F7CYSGY?is=b_sAHHPbSn1mLddc",
 "https://youtube.com/shorts/kEsGUHz5UO0?is=cQo4BZZIy4SSP3yS",
@@ -113,15 +119,16 @@ const CATEGORIAS = {
 "https://youtube.com/shorts/bAjauFDb3C4?is=0WDgwEiquKnRz7uw",
 "https://youtube.com/shorts/EvazhDZiQQg?is=L3RlqBtpweV9yEp7",
 "https://youtube.com/shorts/vPBrmo8Dn6E?is=QsZwJ4XR1xplNPQ9",
+"https://www.youtube.com/watch?v=JLkV_uVI20I&authuser=0",
 "https://youtube.com/shorts/YakABCI_yWc?is=pXk6eoFDENmiPfOE",
 "https://youtube.com/shorts/S3nO0GrLsj8?is=4Sl5mlf2ywah9Zy8",
 "https://youtube.com/shorts/AXfl-9-P6mc?is=KrdgjVleYUzSEID2",
 "https://youtube.com/shorts/L8q-U55hykA?is=977x2zRqwxnlrHn8",
 "https://youtube.com/shorts/LTo-JE5MXfo?is=Ld5CfyQs1Tzn0qDH",
 "https://youtube.com/shorts/IlhG_n2FW04?is=mI-l5iGVo6ZcQHmg",
-"https://youtube.com/shorts/djZmqufuVj4?is=H4ogjt9u3gfsMpv8",
 "https://youtube.com/shorts/niHitC3tfPM?is=YBl790sfYuNYEb3W",
 "https://youtube.com/shorts/JOIIUkwrLro?is=TK2ne10aRQng-Y3-",
+"https://www.youtube.com/watch?v=Sz19mcb_g9E&authuser=0",
   ],
   "Política & Crimes Relacionados": [
 "https://youtu.be/kwajt0nb91c?is=HxfJcg0KghSfhhB0",
@@ -151,6 +158,7 @@ const CATEGORIAS = {
 "https://youtu.be/Sxz4F3W7sTw?is=H0J_UbFKeAJYS6qW",
 "https://youtu.be/YuGyKixcaC4?is=sm4JxWnQzTslybz7",
 "https://youtu.be/yh-BXGZNr3A?is=2NpDrcEyxqecuBdW",
+"https://youtube.com/shorts/aB3HxosVPPA?is=StkxoSwY-7l2v0Ry",
 "https://youtu.be/6H_8eFmx-g0?is=tLqwhC7Oy6rvWdGm",
 "https://youtu.be/9MmSGuLfwNc?is=Fock2XiGvYcEFSar",
 "https://youtu.be/QuboQOXsErU?is=4xroQ5eFU5a2q6y3",
@@ -167,13 +175,13 @@ const CATEGORIAS = {
 "https://youtube.com/shorts/GFXxaqp38gU?is=Q9SFsCEb1M_KKm_X",
 "https://youtu.be/mduAbOz5Ixg?si=dTWhswWN3xA4KJOb",
 "https://youtu.be/0Hl5nqHiZn0?si=H3kyvLl_rzqpvlyX",
-"https://youtu.be/n3flTYtuKaM?si=rVuvXWe73utjxF7_",
   ],
   "Matemática": [
 "https://youtu.be/Ztz6VX0kIPc?is=bk8nxawv5tHK9hF-",
 "https://www.youtube.com/watch?v=Wc1kZozm9Yg",
 "https://youtu.be/gsHJl7nhhgg?is=g1GpJhLpagWdO7lz",
 "https://youtu.be/cHZWZhHQq4g?is=kY0NA6wDDSL5Vzt4",
+"https://x.com/Math_files/status/2135888434476560674 | Vídeo de matemática (X)",
 "https://youtu.be/obKEn1KkMUI?is=XxR9t8z0vNNN6tso",
 "https://youtu.be/obSj6Mpd4FE?is=_7w-pdeqwz-rSCYf",
 "https://youtu.be/37RD-81R2o4?is=UiMaL3ZuXaEaTHht",
@@ -234,16 +242,34 @@ const CATEGORIAS = {
   ],
   "Tecnologia da Informação": [
 "https://www.youtube.com/watch?v=w6x87ina1dE&authuser=3",
+"https://www.youtube.com/watch?v=ExUM99KV4kE&authuser=0",
 "https://www.youtube.com/watch?v=to2qocoG3Ds&authuser=3",
+"https://www.youtube.com/watch?v=6JPiHvix1Oo&authuser=0",
+"https://www.youtube.com/watch?v=pFTgWgb5wiM&authuser=0",
+"https://www.youtube.com/watch?v=-FZvPjAb9dY&authuser=0",
   ],
-  "Urbanismo": [],
+  "Química": [
+"https://www.youtube.com/watch?v=YCR_HheZAWw&authuser=0",
+"https://www.youtube.com/watch?v=UFa0tPiAo_Q&authuser=0",
+"https://www.youtube.com/watch?v=UYiznZZx32k&authuser=0",
+"https://www.youtube.com/watch?v=BJ0sTn6TWlA&authuser=0",
+"https://www.youtube.com/watch?v=qZjySn9IKM8&authuser=0",
+"https://www.youtube.com/watch?v=hc5bo7f_z9E&authuser=0",
+"https://www.youtube.com/watch?v=cQFyHz2BXp0&authuser=0",
+"https://www.youtube.com/watch?v=Pk-JQA4j9dM&authuser=0",
+"https://www.youtube.com/watch?v=o8d3vsI6jY8&authuser=0",
+"https://www.youtube.com/watch?v=qEMStx7_f3U&authuser=0",
+"https://www.youtube.com/watch?v=qEMStx7_f3U&authuser=0",
+
+  ],
 };
 /* ===== daqui para baixo não precisa mexer ===== */
 const player=document.getElementById("player");
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
-function tocar(id,short){
-  const f=el("iframe",short?"short":"");
-  f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0&playsinline=1";
+function tocar(id,short,x){
+  const f=el("iframe",x?"post":short?"short":"");
+  f.src=x?"https://platform.twitter.com/embed/Tweet.html?theme=dark&lang=pt&id="+id
+    :"https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0&playsinline=1";
   f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
   f.allowFullscreen=true;
   const b=el("button","","Fechar");
@@ -253,6 +279,14 @@ function tocar(id,short){
 for(const [nome,links] of Object.entries(CATEGORIAS)){
   const fila=el("div","fila");
   for(const link of links){
+    /* Posts do X: "link | Título que aparece no cartão" */
+    const post=link.match(/(?:x|twitter)\.com\/\w+\/status\/(\d+)/)?.[1];
+    if(post){
+      const c=el("button","card");
+      c.append(el("div","capa vazio logox","𝕏"),el("span","",link.split("|")[1]?.trim()||"Vídeo no X"));
+      c.onclick=()=>tocar(post,false,true);
+      fila.append(c);continue;
+    }
     const id=link.match(/(?:youtu\.be\/|shorts\/|live\/|[?&]v=)([\w-]{11})/)?.[1];
     if(!id)continue;
     const card=el("button","card"),img=el("img","capa"),t=el("span");
